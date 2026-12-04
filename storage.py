@@ -85,6 +85,19 @@ CREATE TABLE IF NOT EXISTS accepted_proofs (
     sequence INTEGER NOT NULL UNIQUE,
     payload TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS provisional_acceptances (
+    acceptance_id INTEGER PRIMARY KEY,
+    proof_id INTEGER NOT NULL,
+    recovery_batch TEXT NOT NULL,
+    front_id INTEGER NOT NULL UNIQUE,
+    request TEXT NOT NULL,
+    sample TEXT NOT NULL,
+    payload TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS provisional_id_mappings (
+    provisional_id INTEGER PRIMARY KEY,
+    acceptance_id INTEGER NOT NULL UNIQUE REFERENCES accepted_proofs
+);
 '''
 
 
