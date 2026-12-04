@@ -1,0 +1,37 @@
+{
+  "draft": {
+    "manuscript": "河岸版组",
+    "paper": "landscape",
+    "turn": "short",
+    "pages": [
+      {"origin": "A", "slot": {"row": 0, "col": 0}, "ref": "F"},
+      {"origin": "B", "slot": {"row": 0, "col": 1}, "ref": "F"}
+    ],
+    "backs": [
+      {"slot": {"row": 0, "col": 0}, "ref": "Y"},
+      {"slot": {"row": 0, "col": 1}, "ref": "X"}
+    ]
+  },
+  "batch": "morning",
+  "marks": ["rose", "indigo"],
+  "recovery": {
+    "draft": {
+      "manuscript": "三张复机试印",
+      "paper": "landscape",
+      "turn": "short",
+      "pages": [
+        {"origin": "A", "slot": {"row": 0, "col": 0}, "ref": "F"},
+        {"origin": "B", "slot": {"row": 0, "col": 1}, "ref": "F"},
+        {"origin": "C", "slot": {"row": 1, "col": 0}, "ref": "F"}
+      ],
+      "backs": [
+        {"slot": {"row": 0, "col": 0}, "ref": "Y"},
+        {"slot": {"row": 0, "col": 1}, "ref": "X"},
+        {"slot": {"row": 1, "col": 1}, "ref": "Z"}
+      ]
+    },
+    "batch": "recovery",
+    "marks": ["rose", "indigo", "ochre"],
+    "requests": ["R1", "R2", "R3"]
+  }
+}
